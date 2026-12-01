@@ -83,6 +83,6 @@ When surgery is decided upon, Carl sees Dr. Aurora.  She does believe she needs 
 
 ### Data
 
-- [All of Carl's data](artifacts.html#carlfrederickson)
-- [All of Carl's team](artifacts.html#carlfredericksoncareteam)
+- [All of Carl's data](artifacts.html#3)
+- [All of Carl's team](artifacts.html#2)
 - [Shared data bundle](Bundle-BundleOrganizations.html)
